@@ -26,7 +26,7 @@
    
    "requires": ["sample_lib"],
 
-   "usr-msg-topics": ["SAMPLE_APP_SEND_HK_TOPICID,4"]
+   "usrmsg-topics": ["SAMPLE_APP_SEND_HK_TOPICID,4"]
 
 }}
 
